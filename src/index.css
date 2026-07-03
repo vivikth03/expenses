@@ -1,0 +1,40 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080810;
+  color: #E8E8F0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom selection color */
+::selection {
+  background: rgba(124, 109, 255, 0.3);
+}
+
+/* Smooth transitions on interactive elements */
+button, a {
+  transition: opacity 0.15s ease;
+}
+
+/* Fix for MUI Dialog backdrop blur */
+.MuiDialog-root .MuiBackdrop-root {
+  backdrop-filter: blur(8px);
+  background: rgba(8, 8, 16, 0.7);
+}
+
+/* Recharts SVG text */
+.recharts-text {
+  fill: #8888AA;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+}
