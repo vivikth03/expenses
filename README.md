@@ -1,4 +1,4 @@
-# FinFlow — Personal Finance OS
+# FinFlow - Personal Finance OS
 
 A full-stack personal finance app with dark glassmorphism UI. Track income, expenses, savings, investments, set budgets, manage recurring bills, and split costs with groups.
 
